@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TONY FX SM | Next-Gen Nifty 50 Institutional Levels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Interactive Particle Network Background -->
+  <canvas id="bgCanvas"></canvas>
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- Live Institutional Ticker Bar -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>⚡ TFXSM NIFTY INSTITUTIONAL LEVELS</span>
+      <span>•</span>
+      <span class="t-blue">🔵 BLUE LINE: LONG ENTRY ZONE</span>
+      <span>•</span>
+      <span class="t-red">🔴 RED LINE: SHORT ENTRY / TP</span>
+      <span>•</span>
+      <span class="t-emerald">📈 1:4 RISK-REWARD POTENTIAL</span>
+      <span>•</span>
+      <span>⏱️ OPTIMIZED FOR 1M &amp; 5M TIMEFRAMES</span>
+      <span>•</span>
+      <span class="t-gold">🔥 15 TRADING DAYS: ₹1,299 (56% OFF)</span>
+      <span>•</span>
+      <span>👑 YOU ARE YOUR OWN GURU</span>
+      <span>•</span>
+      <!-- Duplicate for seamless infinite loop -->
+      <span>⚡ TFXSM NIFTY INSTITUTIONAL LEVELS</span>
+      <span>•</span>
+      <span class="t-blue">🔵 BLUE LINE: LONG ENTRY ZONE</span>
+      <span>•</span>
+      <span class="t-red">🔴 RED LINE: SHORT ENTRY / TP</span>
+      <span>•</span>
+      <span class="t-emerald">📈 1:4 RISK-REWARD POTENTIAL</span>
+      <span>•</span>
+      <span>⏱️ OPTIMIZED FOR 1M &amp; 5M TIMEFRAMES</span>
+      <span>•</span>
+      <span class="t-gold">🔥 15 TRADING DAYS: ₹1,299 (56% OFF)</span>
+      <span>•</span>
+      <span>👑 YOU ARE YOUR OWN GURU</span>
+    </div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" data-page="home">
+        <span class="brand-badge">TFXSM</span>
+        <span class="brand-text">NIFTY 50 INSTITUTIONAL -01 LEVELS</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="why-choose">Why Choose TONY FX SM?</button>
+        <button class="nav-link" data-page="benefits">Benefits of Institutional Levels</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search site" title="Search site">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Drawer -->
+    <div class="search-bar" id="searchBar">
+      <div class="container search-inner">
+        <input type="text" id="searchInput" placeholder="Search strategies, pricing, stop loss, Nifty 50..." autocomplete="off" />
+        <button id="clearSearch" class="clear-btn">Clear</button>
+      </div>
+      <div class="container search-results" id="searchResults"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-view active">
+      
+      <!-- Hero Banner -->
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="pill-tag">
+              <span class="live-dot"></span> NEXT-GEN INTRADAY ENGINE • 1M &amp; 5M TIMEFRAMES
+            </div>
+            <h1>
+              TONY FX SM <br />
+              <span class="gradient-text">NIFTY 50</span> <br />
+              INSTITUTIONAL LEVELS
+            </h1>
+            <p class="hero-sub">
+              Join our <strong>Premium Group</strong> and simplify your trading journey! Save up to <strong>56%</strong> with flexible trading-day plans. Get exclusive <strong>Nifty 50 institutional levels</strong>. Elevate your trading game and stay ahead in the market—join now!
+            </p>
+
+            <!-- Animated Stats Strip -->
+            <div class="stats-strip">
+              <div class="stat-item">
+                <span class="stat-num" data-target="56" data-suffix="%">0%</span>
+                <span class="stat-label">Max Savings</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">1:4</span>
+                <span class="stat-label">Risk-Reward Ratio</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num" data-target="5" data-suffix="M">0M</span>
+                <span class="stat-label">Precision Timeframe</span>
+              </div>
+            </div>
+
+            <!-- Live Animated Terminal Chart Card -->
+            <div class="terminal-preview-card tilt-card">
+              <div class="card-glare"></div>
+              <div class="terminal-header">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="terminal-title">NIFTY 50 • 5M INSTITUTIONAL ZONES</span>
+                <span class="terminal-status"><span class="pulse-ring"></span> LIVE SIGNAL</span>
+              </div>
+              <svg class="chart-svg" viewBox="0 0 600 225" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+                  </linearGradient>
+                  <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="3" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <line x1="0" y1="45" x2="600" y2="45" stroke="#1e293b" stroke-dasharray="4" />
+                <line x1="0" y1="112" x2="600" y2="112" stroke="#1e293b" stroke-dasharray="4" />
+                <line x1="0" y1="180" x2="600" y2="180" stroke="#1e293b" stroke-dasharray="4" />
+
+                <line x1="0" y1="45" x2="600" y2="45" stroke="#ef4444" stroke-width="2.5" filter="url(#neonGlow)" />
+                <rect x="430" y="23" width="160" height="19" rx="4" fill="rgba(239,68,68,0.22)" stroke="rgba(239,68,68,0.5)" />
+                <text x="438" y="36" fill="#fca5a5" font-size="10" font-weight="bold" font-family="JetBrains Mono">RED LINE: SHORT / TP</text>
+
+                <line x1="0" y1="180" x2="600" y2="180" stroke="#3b82f6" stroke-width="2.5" filter="url(#neonGlow)" />
+                <rect x="12" y="187" width="166" height="19" rx="4" fill="rgba(59,130,246,0.22)" stroke="rgba(59,130,246,0.5)" />
+                <text x="20" y="200" fill="#93c5fd" font-size="10" font-weight="bold" font-family="JetBrains Mono">BLUE LINE: LONG ENTRY</text>
+
+                <polygon fill="url(#areaGrad)" points="20,135 65,160 100,145 140,178 175,154 205,179 255,120 300,134 355,82 410,95 470,47 525,68 575,47 575,180 20,180" />
+
+                <polyline class="animated-price-line" fill="none" stroke="#10b981" stroke-width="3" filter="url(#neonGlow)"
+                  points="20,135 65,160 100,145 140,178 175,154 205,179 255,120 300,134 355,82 410,95 470,47 525,68 575,47" />
+
+                <circle class="pulse-node" cx="205" cy="179" r="6" fill="#3b82f6" stroke="#fff" stroke-width="2" />
+                <text x="165" y="144" fill="#93c5fd" font-size="11" font-weight="bold" font-family="Inter">⚡ Retest Entry</text>
+
+                <circle class="pulse-node-red" cx="470" cy="47" r="6" fill="#ef4444" stroke="#fff" stroke-width="2" />
+                <text x="425" y="72" fill="#fca5a5" font-size="11" font-weight="bold" font-family="Inter">🎯 Target Hit</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Pricing & Direct Checkout Card -->
+          <div class="pricing-panel reveal delay-1">
+            <div class="pricing-header">
+              <h2>TFXSM Subscription Plans</h2>
+              <p>Exclusive <strong>Nifty 50</strong> Institutional Levels. <strong>Save more &amp; trade smarter! 🚀</strong></p>
+            </div>
+
+            <div class="plan-cards">
+              <!-- Basic: 5 Trading Days -->
+              <div class="plan-card tilt-card">
+                <div class="card-glare"></div>
+                <div class="plan-badge save-50" style="background: rgba(231, 76, 60, 0.2); color: #f87171;">50% OFF</div>
+                <h3>Basic • 5 Trading Days</h3>
+                <div class="price-row">
+                  <span class="new-price">₹499</span>
+                  <span class="period">/ 5 trading days</span>
+                </div>
+                <p class="plan-desc">Full access to Nifty 50 Institutional Levels for 5 trading days.</p>
+                <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%205%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-outline shimmer-btn">
+                  Subscribe (5 Days)
+                </a>
+              </div>
+
+              <!-- Standard: 10 Trading Days -->
+              <div class="plan-card tilt-card">
+                <div class="card-glare"></div>
+                <div class="plan-badge save-50" style="background: rgba(231, 76, 60, 0.2); color: #f87171;">52% OFF</div>
+                <h3>Standard • 10 Trading Days</h3>
+                <div class="price-row">
+                  <span class="new-price">₹949</span>
+                  <span class="period">/ 10 trading days</span>
+                </div>
+                <p class="plan-desc">Full access to Nifty 50 Institutional Levels for 10 trading days.</p>
+                <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%2010%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-outline shimmer-btn">
+                  Subscribe (10 Days)
+                </a>
+              </div>
+
+              <!-- Best Value: 15 Trading Days with Animated Rotating Neon Border -->
+              <div class="neon-border-wrap tilt-card">
+                <div class="plan-card featured">
+                  <div class="card-glare"></div>
+                  <div class="plan-badge save-63" style="background: rgba(39, 174, 96, 0.22); color: #34d399;">🔥 BEST VALUE • 56% OFF</div>
+                  <h3>Best Value • 15 Trading Days</h3>
+                  <div class="price-row">
+                    <span class="new-price">₹1,299</span>
+                    <span class="period">/ 15 trading days</span>
+                  </div>
+                  <p class="plan-desc">Maximum savings with uninterrupted daily Nifty 50 institutional levels.</p>
+                  <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%2015%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-primary shimmer-btn">
+                    Subscribe (15 Days)
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Connect With Me (All 5 Social Links) -->
+            <div class="social-bar" style="grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); gap: 8px;">
+              <a href="https://api.whatsapp.com/send?phone=918075524213&text=Hi%20Tony,%20I%20have%20a%20query%20about%20TFXSM" target="_blank" rel="noopener" class="social-link whatsapp">
+                <span>💬 WhatsApp</span>
+              </a>
+              <a href="https://t.me/tony_fx_sm" target="_blank" rel="noopener" class="social-link">
+                <span>✈️ Telegram</span>
+              </a>
+              <a href="http://instagram.com/tony_fx_sm" target="_blank" rel="noopener" class="social-link instagram">
+                <span>📸 Instagram</span>
+              </a>
+              <a href="https://www.youtube.com/channel/UCYtEqHQvBXJRKYqajt3G84A" target="_blank" rel="noopener" class="social-link">
+                <span>▶️ YouTube</span>
+              </a>
+              <a href="https://www.tradingview.com/u/tony_fx_sm/" target="_blank" rel="noopener" class="social-link">
+                <span>📊 TradingView</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Motto Banner + Interactive Showcase Carousel -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <span class="eyebrow">INDEPENDENT TRADING MINDSET</span>
+            <h2 class="glow-heading">YOU ARE YOUR OWN GURU 👑</h2>
+            <p>Spot It. Trust It. Take It.</p>
+          </div>
+
+          <!-- Interactive 4-Slide Showcase Carousel -->
+          <div class="carousel-wrapper reveal" id="levelCarousel">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-slide active">
+                <div class="slide-visual">
+                  <span class="slide-tag">SETUP 01 • DEMAND RETEST</span>
+                  <h3>Nifty 50 Institutional Retest</h3>
+                  <p>Price taps the Blue Institutional Demand Line on the 5-minute timeframe with volume confirmation, launching a clean intraday rally toward the upper Red Line.</p>
+                  <div class="slide-metrics">
+                    <span>Timeframe: <strong>5 Min</strong></span>
+                    <span>Option: <strong>ATM Call</strong></span>
+                    <span>R:R Potential: <strong>1:4</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <div class="slide-visual">
+                  <span class="slide-tag red-tag">SETUP 02 • SUPPLY REJECTION</span>
+                  <h3>Nifty 50 Red Line Rejection</h3>
+                  <p>Price rejects at the Red Institutional Supply Line. Waiting for a 5-minute candle close and retest filters out false breakouts before entering ATM Puts.</p>
+                  <div class="slide-metrics">
+                    <span>Timeframe: <strong>1M / 5M</strong></span>
+                    <span>Option: <strong>ATM Put</strong></span>
+                    <span>Stop Loss: <strong>Above Blue Line</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <div class="slide-visual">
+                  <span class="slide-tag emerald-tag">SETUP 03 • PRECISION ZONES</span>
+                  <h3>Zone-to-Zone Precision Targets</h3>
+                  <p>Clear predefined entry, stop-loss, and take-profit boundaries remove emotional hesitation and eliminate the need to wait for live calls.</p>
+                  <div class="slide-metrics">
+                    <span>Entries: <strong>Retest Based</strong></span>
+                    <span>Noise: <strong>Zero Guesswork</strong></span>
+                    <span>Style: <strong>Scalp &amp; Intraday</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <div class="slide-visual">
+                  <span class="slide-tag gold-tag">SETUP 04 • CONFLUENCE</span>
+                  <h3>Multi-Confirmation Confluence</h3>
+                  <p>Combine TFXSM institutional levels with your existing price action, VWAP, or market structure rules for high-conviction execution.</p>
+                  <div class="slide-metrics">
+                    <span>Index: <strong>Nifty 50 Only</strong></span>
+                    <span>Capital: <strong>Flexible Strikes</strong></span>
+                    <span>Edge: <strong>Tested System</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+            <button class="carousel-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+            <div class="carousel-dots" id="carouselDots"></div>
+          </div>
+
+          <!-- Help & Contact Strip -->
+          <div class="help-banner reveal">
+            <div>
+              <h3>📩 Need Help?</h3>
+              <p>Email us at <a href="mailto:businesstfxsm@gmail.com">businesstfxsm@gmail.com</a> for any assistance. 💼 Secure your Nifty 50 institutional levels now and trade with confidence! 📊</p>
+            </div>
+            <div class="help-actions">
+              <a href="https://api.whatsapp.com/send?phone=918075524213&text=Hi%20Tony,%20I%20have%20a%20query%20about%20TFXSM" target="_blank" rel="noopener" class="btn btn-primary shimmer-btn">
+                Chat on WhatsApp
+              </a>
+              <a href="https://t.me/tony_fx_sm" target="_blank" rel="noopener" class="btn btn-outline">
+                Telegram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How to Trade Guide Section -->
+      <div class="section-block alt-bg" id="how-to-trade">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">TRADING PLAYBOOK</span>
+            <h2>HOW TO TRADE WITH TFXSM INSTITUTIONAL LEVELS</h2>
+          </div>
+
+          <div class="guide-grid">
+            <div class="guide-card tilt-card reveal">
+              <div class="card-glare"></div>
+              <h3>🔍 Overview</h3>
+              <p>This trading system combines simplicity with powerful insights for accurate entries and exits. It’s structured for active traders using the <strong>5-minute timeframe</strong> who want to make clear, confident trading decisions in fast-moving markets.</p>
+              
+              <h4 class="sub-head">📌 Key Strategy Guidelines</h4>
+              <ul class="feature-list">
+                <li><strong>🔄 Retest Entries:</strong> Aim to enter trades on retests rather than breakouts for better positioning.</li>
+                <li><strong>✅ Multiple Confirmations:</strong> Use more than one confirmation to validate each trade, helping avoid impulsive decisions.</li>
+                <li><strong>💰 ATM Options Focus:</strong> Stick to at-the-money (ATM) options or above for optimal liquidity and manageable risk.</li>
+              </ul>
+            </div>
+
+            <div class="guide-card tilt-card reveal delay-1">
+              <div class="card-glare"></div>
+              <h3>📖 System Explanation</h3>
+              <p>This setup leverages volume, historical price action, and price ranges to pinpoint high-probability entry and exit points. This methodology is designed to reduce guesswork, allowing traders to manage trades with a consistent approach.</p>
+
+              <h4 class="sub-head">⏰ Timeframe Recommendation</h4>
+              <p>This system is specifically optimized for the <strong>1 or 5-minute timeframe</strong>, making it suitable for those trading shorter intervals with precision.</p>
+
+              <h4 class="sub-head">✨ Original Content</h4>
+              <p>This trading system is the product of my own expertise and rigorous testing. It’s a unique approach developed through real market experience to offer a clear edge in trading.</p>
+            </div>
+          </div>
+
+          <!-- Entry / Exit / SL / TP Rules Matrix -->
+          <div class="rules-grid">
+            <div class="rule-box blue-border tilt-card reveal">
+              <div class="card-glare"></div>
+              <h3>📉 Entry / Exit Signals</h3>
+              <div class="signal-item">
+                <span class="dot blue"></span>
+                <div>
+                  <strong>🔵 Blue Line:</strong> Signals potential <strong>long entry</strong>.
+                </div>
+              </div>
+              <div class="signal-item">
+                <span class="dot red"></span>
+                <div>
+                  <strong>🔴 Red Line:</strong> Indicates potential <strong>short entry</strong>.
+                </div>
+              </div>
+              <p class="tip-note">💡 <strong>Tip:</strong> Align these signals with additional confirmations from your trading strategy for optimal performance.</p>
+            </div>
+
+            <div class="rule-box red-border tilt-card reveal delay-1">
+              <div class="card-glare"></div>
+              <h3>🛑 Stop Loss Rules</h3>
+              <p><strong>Long Trades:</strong> Set your stop loss at the nearest <strong>red line below</strong> the entry point, or adjust based on whether the 5-minute candle crosses the red line.</p>
+              <p><strong>Short Trades:</strong> Use the <strong>blue line above</strong> as the stop loss.</p>
+            </div>
+
+            <div class="rule-box emerald-border tilt-card reveal delay-2">
+              <div class="card-glare"></div>
+              <h3>🎯 Take Profit Targets</h3>
+              <p><strong>Long Entries:</strong> Target the next <strong>red line above</strong> or exit if other indicators suggest a prudent exit.</p>
+              <p><strong>Short Entries:</strong> Target the next <strong>blue line below</strong>, following similar guidelines.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Level Simulator Tool -->
+          <div class="simulator-card reveal">
+            <div class="sim-header">
+              <div>
+                <span class="eyebrow">INTERACTIVE RULE CHECKER</span>
+                <h3>Quick Trade Setup Calculator</h3>
+              </div>
+              <div class="sim-controls">
+                <button class="sim-btn active" data-direction="long">🔵 Blue Line (Long Setup)</button>
+                <button class="sim-btn" data-direction="short">🔴 Red Line (Short Setup)</button>
+              </div>
+            </div>
+            <div class="sim-output" id="simOutput"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: WHY CHOOSE TONY FX SM ==================== -->
+    <section id="page-why-choose" class="page-view">
+      <div class="container page-container">
+        <div class="section-heading center">
+          <span class="eyebrow">THE INSTITUTIONAL EDGE</span>
+          <h2>Why Choose TONY FX SM INSTITUTIONAL LEVELS?</h2>
+          <p>Built for disciplined Nifty 50 options traders who value clarity over noise.</p>
+        </div>
+
+        <div class="cards-3-grid">
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">🎯</div>
+            <h3>Precision Institutional Zones</h3>
+            <p>Derived from volume profiles, historical price action, and institutional liquidity ranges—giving you exact Blue &amp; Red levels before price arrives.</p>
+          </div>
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">🛡️</div>
+            <h3>Defined Risk Management</h3>
+            <p>Every trade setup comes with crystal-clear Stop Loss and Take Profit boundaries using the nearest opposite institutional line.</p>
+          </div>
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">⚡</div>
+            <h3>Built for 1M &amp; 5M Scalping</h3>
+            <p>Engineered specifically for fast-moving Nifty 50 options with high-liquidity ATM strike selection.</p>
+          </div>
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">🔄</div>
+            <h3>Retest-First Discipline</h3>
+            <p>Eliminates FOMO breakout traps by focusing on structured retests and multi-confirmation entries.</p>
+          </div>
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">💸</div>
+            <h3>Up to 56% Savings</h3>
+            <p>Choose flexible 5-day (₹499), 10-day (₹949), or 15-day (₹1,299) trading day plans tailored to your schedule.</p>
+          </div>
+          <div class="info-card tilt-card">
+            <div class="card-glare"></div>
+            <div class="card-icon">👑</div>
+            <h3>Self-Reliant Trading</h3>
+            <p>Stop relying on delayed tips. Learn to read levels independently—because <em>You Are Your Own Guru</em>.</p>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <h3>Ready to trade with Nifty 50 Institutional Levels?</h3>
+          <div class="cta-buttons">
+            <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%205%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-outline shimmer-btn">5 Days Plan (₹499)</a>
+            <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%2010%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-outline shimmer-btn">10 Days Plan (₹949)</a>
+            <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%2015%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-primary shimmer-btn">15 Days Plan (₹1,299)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: BENEFITS ==================== -->
+    <section id="page-benefits" class="page-view">
+      <div class="container page-container">
+        <div class="section-heading center">
+          <span class="eyebrow">TRADER ADVANTAGES</span>
+          <h2>Benefits of Tony FX SM Institutional Levels</h2>
+          <p>Take control of your trades with Tony FX SM Institutional Levels today! 🌟</p>
+        </div>
+
+        <div class="benefits-list">
+          <div class="benefit-row tilt-card">
+            <div class="card-glare"></div>
+            <div class="benefit-emoji">🚀</div>
+            <div>
+              <h3>Capture Every Trend Moment of the Market</h3>
+              <p>Our system ensures you never miss the perfect trade opportunity across Nifty 50 intraday swings.</p>
+            </div>
+          </div>
+
+          <div class="benefit-row tilt-card">
+            <div class="card-glare"></div>
+            <div class="benefit-emoji">💼</div>
+            <div>
+              <h3>Low Risk, High Profit Potential</h3>
+              <p>✅ Achieve an impressive <strong>1:4 Risk-Reward Ratio</strong> effortlessly by entering at institutional retests with tight stop losses.</p>
+            </div>
+          </div>
+
+          <div class="benefit-row tilt-card">
+            <div class="card-glare"></div>
+            <div class="benefit-emoji">💰</div>
+            <div>
+              <h3>Minimal Costs, Maximum Freedom</h3>
+              <ul>
+                <li>Spend on only two orders' brokerage fees for levels.</li>
+                <li>Flexibility to choose the strike price that suits your capital (ATM or above recommended).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="benefit-row tilt-card">
+            <div class="card-glare"></div>
+            <div class="benefit-emoji">⏳</div>
+            <div>
+              <h3>No More Waiting for Tips</h3>
+              <p>Trade independently and enjoy complete freedom in your trading journey without waiting for someone else's entry or exit alerts.</p>
+            </div>
+          </div>
+
+          <div class="benefit-row tilt-card">
+            <div class="card-glare"></div>
+            <div class="benefit-emoji">🔗</div>
+            <div>
+              <h3>Integrate Your Own Strategies</h3>
+              <p>Combine this with your trading strategy for multiple confirmations and better results.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <h3>Spot It. Trust It. Take It.</h3>
+          <p>Join our Premium Group today and elevate your Nifty 50 trading.</p>
+          <div class="cta-buttons">
+            <a href="https://api.whatsapp.com/send?phone=918075524213&text=I%20want%20to%20join%20the%2015%20Trading%20Days%20Plan" target="_blank" rel="noopener" class="btn btn-primary shimmer-btn">Get 15 Trading Days (₹1,299)</a>
+            <button class="btn btn-outline" data-page="home">Back to Home &amp; Guide</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Quick WhatsApp Action Button -->
+  <a href="https://api.whatsapp.com/send?phone=918075524213&text=Hi%20Tony,%20I%20have%20a%20query%20about%20TFXSM"
+     target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp">
+    <span class="wa-pulse"></span>
+    💬 Join VIP
+  </a>
+
+  <!-- Footer & Disclaimers -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-motto">Spot It. Trust It. Take It.</div>
+
+      <div class="disclaimer-grid">
+        <div class="disclaimer-block">
+          <h4>⚠️ Risk &amp; Educational Disclaimer</h4>
+          <p>All the information shared in this channel, including trading levels, strategies, and analysis, is for <strong>educational purposes only</strong>. Trading and investing involve substantial risk, and past performance does not guarantee future results.</p>
+          <p>Please trade or invest responsibly and only use funds you can afford to lose. Investments are subject to market risks, including the loss of principal. Carefully read and understand all related risks and documents before making any financial decisions.</p>
+        </div>
+
+        <div class="disclaimer-block">
+          <h4>🏛️ SEBI Disclaimer</h4>
+          <p>I am <strong>not a SEBI-registered investment advisor</strong>. The information provided is not financial or investment advice. Always consult a qualified financial advisor or SEBI-registered professional before making trading or investment decisions.</p>
+          <p class="copyright"><strong>Copyright @Tony fx sm 2025</strong> — All content, including text, images, and other materials, shared on this channel is protected by copyright laws. Unauthorized reproduction, distribution, or use of this content without prior written permission is strictly prohibited.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
